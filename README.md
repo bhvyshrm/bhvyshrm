@@ -91,17 +91,6 @@ const bhavya = {
 
 <div align="center">
 
-<!-- GitHub Trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=bhvyshrm&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" />
-
-<br/><br/>
-
-<!-- Stats & Top Languages Side-by-Side -->
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=bhvyshrm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=00f2fe&text_color=c9d1d9" alt="Bhavya's GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhvyshrm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
-
-<br/>
-
 <!-- Contribution Streak -->
 <img src="https://streak-stats.demolab.com/?user=bhvyshrm&theme=tokyonight&hide_border=true&background=0d1117&ring=00f2fe&fire=58a6ff&currStreakLabel=00f2fe" alt="GitHub Streak" />
 
@@ -110,23 +99,6 @@ const bhavya = {
 <!-- Contribution Activity Graph -->
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=bhvyshrm&bg_color=0d1117&color=58a6ff&line=00f2fe&point=ffffff&area=true&hide_border=true" alt="Contribution Activity Graph" />
 
-<br/><br/>
-
-<!-- LeetCode Live Card + Heatmap -->
-<img width="75%" src="https://leetcard.jacoblin.cool/bhvyshrmleet?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats and Heatmap" />
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhvyshrm/bhvyshrm/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhvyshrm/bhvyshrm/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/bhvyshrm/bhvyshrm/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
 </div>
 
 ---
