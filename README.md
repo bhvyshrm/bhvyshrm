@@ -40,10 +40,9 @@ const bhavya = {
   currentlyInto: [
     "Data Structures & Algorithms",
     "Real-Time Multiplayer Architecture",
-    "Minimal UI/UX & Liquid-Glass Design"
   ],
   flagshipBuild: "IPL Bid Wars — full-stack real-time cricket auction game",
-  beyondCode: ["Original songwriting & AI audio", "Short-form video editing", "Cricket & Chess"]
+  
 };
 ```
 
